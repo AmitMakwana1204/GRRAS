@@ -103,7 +103,7 @@ button:hover {
         <div class="Register">
         <h2>Register Form</h2>
 
-        <form id="registerForm">
+        <form id="registerForm" onsubmit="return registerForm( )">
             
             <div class="form-group">
                 <label for="fullName">Full Name</label>
@@ -141,22 +141,29 @@ button:hover {
         </form>
     </div>
     <script>
+
+    function registerForm () {
+
     let Name = document.getElementById('fullName').value.trim(); // let Name = "amit";
     let email = document.getElementById('email').value.trim(); // let email = "makwana@gmail.com";
     let pass = document.getElementById('password').value; // let pass = 123456;
     let confirmPass = document.getElementById('confirmPassword').value; // let confirmPass = 123456;
 
-    if (Name === '') {
+    if (Name === "") {
         document.getElementById('nameError').innerHTML = 'Enter a Name';
+        return false;
     } 
     else if (email === '' || !email.includes("@")) {
         document.getElementById('emailError').innerHTML = 'Enter a valid email.';
+        return false;
     } 
     else if (pass.length < 6) {
         document.getElementById('passwordError').innerHTML = 'Password must be at least 6 characters.';
+        return false;
     } 
     else if (confirmPass !== pass) {
         document.getElementById('confirmError').innerHTML = 'Passwords do not match.';
+        return false;
     }
     else {
         console.log(`UserName :`, Name);
@@ -166,9 +173,12 @@ button:hover {
 
         const successMsg = document.getElementById('successMessage');
         console.log('Registration successful! Welcome ', Name);
+        
+        form.reset();
+        return true;
     }
 
-
+    }
     </script>
 </body>
 </html>

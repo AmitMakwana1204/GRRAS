@@ -1,5 +1,5 @@
     let Name = "amit";
-    let email = "makwana@gmail.com";
+    let email = "makwanagmail.com";
     let pass = 123456;
     let confirmPass = 123456;
 
