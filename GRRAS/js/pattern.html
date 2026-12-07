@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // // simple pattern using Javascript
+        for (row = 0; row < 4; row++) {
+            for (col = 0; col < 4; col++) {
+                document.write("*")
+            }
+            document.write("</br>")
+        }
+
+        //  series pattern 
+        for (row = 0; row < 4; row++) {
+            for (col = 0; col < row; col++) {
+                document.write("*")
+            }
+            document.write("</br>")
+        }
+
+        // alphabetic patterns ("A")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row == 0 || row == 2 || col == 0 || col == 3) {
+                    document.write("*")
+                } else {
+                    document.write("&nbsp &nbsp")
+                }
+            }
+            document.write("</br>")
+        }
+
+        // ("B")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row == 0 || col == 0 || row == 2 || row == 4 || col == 4) {
+                    document.write("*")
+                } else {
+                    document.write("&nbsp &nbsp")
+                }
+            }
+            document.write("</br>")
+        }
+
+        // ("C")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row == 0 || col == 0 || row == 4) {
+                    document.write("*")
+                } else {
+                    document.write("&nbsp;&nbsp")
+                }
+            }
+            document.write("</br>")
+        }
+
+        //("D")
+
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row == 0 || col == 0 || row == 4 || col == 4) {
+                    document.write("*")
+                } else {
+                    document.write("&nbsp;&nbsp")
+                }
+            }
+            document.write("</br>")
+        }
+
+        // ("E") 
+
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row == 0 || row == 4 || row == 2 || col == 0) {
+                    document.write("*")
+                } else {
+                    document.write("&nbsp;&nbsp")
+                }
+            }
+            document.write("</br>")
+        }
+
+        // ("F")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row == 0 || row == 2 || col == 0) {
+                    document.write("*")
+                } else {
+                    document.write("&nbsp;&nbsp")
+                }
+            }
+            document.write("</br>")
+        }
+
+        // ("G")
+        for (let row = 0; row < 5; row++) {
+            for (let col = 0; col < 5; col++) {
+                if (
+                    row == 0 ||
+                    row == 4 ||
+                    col == 0 ||
+                    (row == 2 && col > 1) ||
+                    (col == 4 && row >= 2)
+                ) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp;&nbsp;");
+                }
+            }
+            document.write("<br/>");
+        }
+
+        // ("H")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (col == 0 || col == 3 || row == 2) {
+                    document.write("*")
+                } else {
+                    document.write("&nbsp &nbsp")
+                }
+            }
+            document.write("</br>")
+        }
+
+        // ("I")
+
+        for (row = 0; row < 4; row++) {
+            for (col = 0; col < 4; col++) {
+                if (row == 0 || row == 3 || col == 1) {
+                    document.write("*")
+                } else {
+                    document.write("&nbsp &nbsp")
+                }
+            }
+            document.write("</br>")
+        }
+
+        // ("J")
+
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row == 0 ||
+                    col == 2 ||
+                    (row == 3 && col < 3) ||
+                    (col == 0 && row == 2)) {
+                    document.write("*")
+                } else {
+                    document.write("&nbsp &nbsp")
+                }
+            }
+            document.write("</br>")
+        }
+
+        // ("K")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (
+                    col == 0 ||
+                    row + col == 3 || col == row
+                 ) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp &nbsp");
+                }
+            }
+            document.write("</br>");
+        }
+
+        // ("L")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (
+                    col == 0 || row == 4
+                 ) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp &nbsp");
+                }
+            }
+            document.write("</br>");
+        } 
+
+//        ("M")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (
+                    col == 0 ||
+                    col == 4 ||
+                    (row == col && row <= 2) ||
+                    (row + col == 4 && row <= 2)) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp;&nbsp");
+                }
+            }
+            document.write("</br>");
+        }
+
+       // ("N")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (col == 0 || col == 4 || (row == col)) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp&nbsp");
+                }
+            }
+            document.write("</br>");
+        }
+
+        // ("O")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row == 0 || row == 4 || col == 0 || col == 4) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp&nbsp");
+                }
+            }
+            document.write("</br>");
+        }
+
+        // ("P")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (col === 0 || row === 0 || row === 2 || (col === 4 && row < 3)) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp&nbsp");
+                }
+            }
+            document.write("</br>");
+        }
+
+        // ("Q")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row === 0 || row === 4 || col === 0 || col === 4 || (row === col && row > 1)) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp&nbsp");
+                }
+            }
+            document.write("</br>");
+        }
+
+        // ("R")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (col === 0 || row === 0 || row === 2 || (col === 4 && row < 3) || (row - col === 2)) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp&nbsp");
+                }
+            }
+            document.write("</br>");
+        }
+
+        // ("S")
+        for (row = 0; row < 5; row++) {
+            for (col = 0; col < 5; col++) {
+                if (row === 0 || row === 2 || row === 4 || (col === 0 && row < 2) || (col === 4 && row > 2)) {
+                    document.write("*");
+                } else {
+                    document.write("&nbsp&nbsp");
+                }
+            }
+            document.write("</br>");
+        }
+
+        // ("T")
+        for (row = 0; row < 5; row++) {
+    for (col = 0; col < 5; col++) {
+        if (row === 0 || col === 2) {
+            document.write("*");
+        } else {
+            document.write("&nbsp;&nbsp;");
+        }
+    }
+    document.write("</br>");
+}
+
+// ("U")
+
+for (row = 0; row < 5; row++) {
+    for (col = 0; col < 5; col++) {
+        if ((col === 0 && row < 4) || (col === 4 && row < 4) || row === 4) {
+            document.write("*");
+        } else {
+            document.write("&nbsp;&nbsp;");
+        }
+    }
+    document.write("</br>");
+}
+
+// ("V")
+
+for (row = 0; row < 5; row++) {
+    for (col = 0; col < 5; col++) {
+        if ((col === 0 && row < 3) || (col === 4 && row < 3) || (row === 3 && (col === 1 || col === 3)) || (row === 4 && col === 2)) {
+            document.write("*");
+        } else {
+            document.write("&nbsp;&nbsp;");
+        }
+    }
+    document.write("</br>");
+}
+
+// ("W")
+for (row = 0; row < 5; row++) {
+    for (col = 0; col < 5; col++) {
+        if (col === 0 || col === 4 || (row === col && row > 2) || (row + col === 4 && row > 2)) {
+            document.write("*");
+        } else {
+            document.write("&nbsp;&nbsp;");
+        }
+    }
+    document.write("</br>");
+}
+
+
+// ("X")
+for (row = 0; row < 5; row++) {
+    for (col = 0; col < 5; col++) {
+        if (row === col || row + col === 4) {
+            document.write("*");
+        } else {
+            document.write("&nbsp;&nbsp;");
+        }
+    }
+    document.write("</br>");
+}
+
+// ("Y")
+for (row = 0; row < 5; row++) {
+    for (col = 0; col < 5; col++) {
+        if ((row === col && row < 3) || (row + col === 4 && row < 3) || (col === 2 && row >= 2)) {
+            document.write("*");
+        } else {
+            document.write("&nbsp;&nbsp;");
+        }
+    }
+    document.write("</br>");
+}
+
+// ("Z")
+for (row = 0; row < 5; row++) {
+    for (col = 0; col < 5; col++) {
+        if (row === 0 || row === 4 || row + col === 4) {
+            document.write("*");
+        } else {
+            document.write("&nbsp;&nbsp;");
+        }
+    }
+    document.write("</br>");
+}
+
+    </script>
+</body>
+
+</html>
+

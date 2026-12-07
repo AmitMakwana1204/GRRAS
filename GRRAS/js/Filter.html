@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script> 
+    let xyz = [{
+        "id":1, 
+        "name": "hello",
+        "experience": 40
+    
+    }, {
+        "id": 2, 
+        "name": "tarun",
+        "experience": 40
+    
+    }, {
+        "id": 3, 
+        "name": "diya",
+        "experience": 89
+    
+    }, {
+        "id": 4, 
+        "name": "amit",
+        "experience": 17
+    
+    }, {
+        "id": 5, 
+        "name": "aman",
+        "experience": 50
+    
+    }, {
+        "id": 6, 
+        "name": "ram",
+        "experience": 20
+    
+    }, {
+        "id":7, 
+        "name": "gautam",
+        "experience": 30
+    
+    }, {
+        "id":8, 
+        "name": "hiloni",
+        "experience": 12
+    
+    }, {
+        "id":9, 
+        "name": "jivan",
+        "experience": 4
+    
+    },
+    {
+        "id":10, 
+        "name": "jitu",
+        "experience": 13
+    
+    }]
+
+
+
+    console.log(xyz);
+    const currentData = "jivan"
+
+    for(i=0; i<xyz.length; i++){
+        console.log(xyz[i])
+
+if(currentData == xyz[i]["name"]) {
+console.log(xyz[i]["name"])
+} else {
+    console.log("data not found")
+}
+    }
+    </script>
+</body>
+</html>
