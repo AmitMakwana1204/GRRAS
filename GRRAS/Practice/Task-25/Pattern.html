@@ -11,38 +11,50 @@
         
 for (row = 0; row < 5; row++) {
     for (col = 0; col < 5; col++) {
-        if (row == 0 || row == 2 || col == 0 || col == 3) {
-            document.write("*")
+        if (row == 0 || row == 2 || col == 0 || col == 4) {
+            document.write("* ")
         } else {
             document.write("&nbsp &nbsp")
         }
     }
     document.write("<br/>");
 }
-document.write("-----------------------<br/>")
 
-for (i = 0; i < 5; i++) {
-    for (j = 0; j < 5; j++) {
-        if (j == 3 && i == 0){
-        document.write("*")
-    } else {
-        document.write("&nbsp &nbsp")
-    }
-    }
-    document.write("<br/>")
-}
 document.write("-----------------------<br/>")
 
         for (row = 0; row < 5; row++) {
             for (col = 0; col < 5; col++) {
-                if (row == 0 || col == 0 || row == 2 || row == 4 || col == 4) {
-                    document.write("*")
+                if (row == 0 || col == 0 || row == 4 || (row == 2 && col == 1) || (row == 2 && col == 2) || (row == 2 && col == 3) || (row == 1 && col == 4) || (row == 3 && col == 4)) {
+                    document.write("* ")
                 } else {
                     document.write("&nbsp &nbsp")
                 }
             }
             document.write("</br>")
         }
+
+        document.write("-----------------------<br/>")
+
+for (i = 0; i < 5; i++) {
+    for (j = 0; j < 5; j++) {
+        if ((j == 2 && i == 0) || (j == 1 && i == 3) ||
+            (j == 1 && i == 1) || (j == 2 && i == 3) ||
+            (j == 2 && i == 1) || (j == 3 && i == 3) ||
+            (j == 3 && i == 1) || (j == 2 && i == 4) ||
+            (j == 0 && i == 2) || (j == 2 && i == 4) ||
+            (j == 1 && i == 2) ||
+            (j == 2 && i == 2) ||
+            (j == 3 && i == 2) ||
+            (j == 4 && i == 2)) {
+        document.write("* ")
+    } else {
+        document.write("&nbsp; &nbsp;")
+    }
+    }
+    document.write("<br/>")
+}
+ document.write("-----------------------<br/>")
+
     </script>
 </body>
 </html>
