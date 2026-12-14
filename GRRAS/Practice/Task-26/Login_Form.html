@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form name="register" onsubmit="return validation()">
+        <label>Username</label>
+        <input type="text" id="username" placeholder="Enter Username"/>
+        <span id ="usernameerror"></span> <br>
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter Your Password"/>
+        <span id="passworderror"></span> <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    <script>
+        function validation()
+        {
+			const username = document.getElementById("username").value;
+			const usernameerror = document.getElementById("usernameerror");
+			usernameerror.innerHTML = "";
+
+			const password = document.getElementById("password").value;
+			const passworderror = document.getElementById("passworderror");
+			passworderror.innerHTML = "";
+
+			const upperCase = password.match(/[A-Z]/);
+			const lowerCase = password.match(/[a-z]/);
+			const numeric = password.match(/[0-9]/);
+			const specialChar = password.match(/[!@#$%&*]/);
+
+
+			const specialChar1 = username.match(/[!@#$%&*]/);
+			
+			// Username validation
+            if(username === "")
+            {
+                usernameerror.innerHTML = "Please Enter Username";
+				return false;
+            }
+			
+			else if(username.length <= 2 || username.length >= 20)
+			{
+				usernameerror.innerHTML = "Username must be between 3 and 20 characters";
+				return false;
+			}
+
+			else if(specialChar1 == null)
+			{
+				usernameerror.innerHTML = "Please Enter Special Character";
+				return false;
+			}        
+
+
+
+			// Password validation 
+			if(password == "")
+			{
+				passworderror.innerHTML = "Please Enter Password";
+				return false;
+        	}
+			
+			else if(password.length < 6)
+			{
+				passworderror.innerHTML = "Password must be at least 6 characters";
+				return false;
+			}
+			else if(upperCase == null)
+			{
+				passworderror.innerHTML = "Please Enter Uppercase";
+				return false;
+			}
+			else if(lowerCase == null)
+			{
+				passworderror.innerHTML = "Please Enter Lowercase";
+				return false;
+			}
+			else if(numeric == null)
+			{
+				passworderror.innerHTML = "Please Enter Number";
+				return false;
+			}
+			else if(specialChar == null)
+			{
+				passworderror.innerHTML = "Please Enter Special Character";
+				return false;
+			}        
+
+			alert("Form Submitted Successfully!");
+            return true;
+			}
+    </script>
+</body>
+</html>
