@@ -16,7 +16,7 @@ let nums = [10, 25, 40, 25];
 // 1. map() — દરેક element બદલીને નવો Array બનાવે છે
 // સમજૂતી: Array ના દરેક નંબર પર લૂપ ફેરવે છે અને દરેક નંબરને 2 વડે ગુણીને
 //         તેટલી જ લંબાઈનો નવો Array બનાવે છે.
-let doubled = nums.map(n => n * 2);
+let doubled = nums.map(p => p * 2);
 console.log("1. map():", doubled);
 // Output: [20, 50, 80, 50]
 

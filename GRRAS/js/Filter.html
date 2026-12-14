@@ -60,13 +60,17 @@
     
     }]
 
-    const currentData = "jivan"
+    let currentData = "amit"
 
-    for(i=0; i<xyz.length; i++){
-    if(currentData == xyz[i]["name"]) {
-    console.log(xyz[i]["name"])
+    for(i=0; i<xyz.length ; i++){
+    // if(currentData == xyz[i]["name"]) {
+    if(currentData === xyz[i]["name"]){
+    console.log(xyz[i]["id"], xyz[i]["name"])
     } 
-    }
+}
+
+    // }
+
     </script>
 </body>
 </html>
