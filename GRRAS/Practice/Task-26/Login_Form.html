@@ -33,9 +33,6 @@
 			const lowerCase = password.match(/[a-z]/);
 			const numeric = password.match(/[0-9]/);
 			const specialChar = password.match(/[!@#$%&*]/);
-
-
-			const specialChar1 = username.match(/[!@#$%&*]/);
 			
 			// Username validation
             if(username === "")
@@ -48,13 +45,7 @@
 			{
 				usernameerror.innerHTML = "Username must be between 3 and 20 characters";
 				return false;
-			}
-
-			else if(specialChar1 == null)
-			{
-				usernameerror.innerHTML = "Please Enter Special Character";
-				return false;
-			}        
+			}     
 
 
 
@@ -91,6 +82,7 @@
 				return false;
 			}        
 
+			console.log("username:",username)
 			alert("Form Submitted Successfully!");
             return true;
 			}

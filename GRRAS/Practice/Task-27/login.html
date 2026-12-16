@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+</head>
+<body>
+    <input type="text" id="username" placeholder="Enter Username"/>
+    <span id="usernameerror"></span> <br/>
+    <input type="password" id="password" placeholder="Enter Your Password"/>
+    <span id="passworderror"></span> <br/>
+    <p>forget password?<a href="forget.html">Click here</a></p><br/>
+    <button type="submit" onclick="validation()">Submit</button>
+    <button type="reset">Reset</button>
+</body>
+<script>
+    function validation()
+    {
+        const username = "Amit";
+        const password = "Amit@123";
+
+        const usernameverify = document.getElementById("username").value;
+        const usernameerror = document.getElementById("usernameerror");
+        usernameerror.innerHTML = "";
+
+        const passwordverify = document.getElementById("password").value;
+        const passworderror = document.getElementById("passworderror");
+        passworderror.innerHTML = "";
+
+        const upperCase = password.match(/[A-Z]/);
+        const lowerCase = password.match(/[a-z]/);
+        const numeric = password.match(/[0-9]/);
+        const specialChar = password.match(/[!@#$%&*]/);
+        
+        // Username validation
+        if(usernameverify === "")
+        {
+            usernameerror.innerHTML = "Please Enter Username";
+            return false;
+        }
+        
+        else if(usernameverify.length <= 2 || usernameverify.length >= 20)
+        {
+            usernameerror.innerHTML = "Username must be between 3 and 20 characters";
+            return false;
+        }
+
+        else if(usernameverify !== username)
+        {
+            usernameerror.innerHTML = "Invalid Username";
+            return false;
+        }
+
+
+
+        
+        // Password validation
+        if(passwordverify == "")
+        {
+            passworderror.innerHTML = "Please Enter Password";
+            return false;
+        }
+        
+        else if(passwordverify.length < 6)
+        {
+            passworderror.innerHTML = "Password must be at least 6 characters long";
+            return false;
+        }
+        
+        else if(!upperCase)
+        {
+            passworderror.innerHTML = "Password must contain at least one uppercase letter";
+            return false;
+        }
+        
+        else if(!lowerCase)
+        {
+            passworderror.innerHTML = "Password must contain at least one lowercase letter";
+            return false;
+        }
+        
+        else if(!numeric)
+        {
+            passworderror.innerHTML = "Password must contain at least one numeric digit";
+            return false;
+        }
+        
+        else if(!specialChar)
+        {
+            passworderror.innerHTML = "Password must contain at least one special character (!@#$%&*)";
+            return false;
+        }
+        else if(passwordverify !== password)
+        {
+            passworderror.innerHTML = "Invalid Password";
+            return false;
+        }
+        console.log("Username:", username);
+        console.log("Password:", password);
+        return true;
+    }
+</script>
+</Body>
+</html>
