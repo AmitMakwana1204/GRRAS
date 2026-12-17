@@ -8,15 +8,18 @@
 
 
 function AutoGenratePassword() {
+
     let password = "";
-    let characters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ,abcdefghijklmnopqrstuvwxyz,0123456789,!@#$%^&*()_+";
+    let characters = "ABCDEFGHIJKLMNOPQRSTUVWXYZZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*()_+";
 
     for (let i = 0; i < 16; i++) {
         const index = Math.round(Math.random() * characters.length);
         password += characters[index];
+
     }
+
     console.log(password);
+
 }
 
-console.log(typeof characters); // string
 AutoGenratePassword();
