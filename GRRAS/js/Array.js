@@ -78,5 +78,6 @@
 const fruits = ["apple", "graps", "berry", "banana", "orange"]
 const veg = fruits.splice( 2,3, "kiwi", "pineapple", "coconut")
 
+
 console.log(veg)
 console.log(fruits)
