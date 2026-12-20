@@ -6,6 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Amit Makwana | MERN Stack Developer</title>
+    <meta name="description" content="Portfolio of Amit Makwana, a BCA graduate and MERN Stack Developer building modern, responsive full-stack web applications and Progressive Web Apps (PWAs).">
+
+    <!-- Open Graph / Social Share Preview -->
+    <meta property="og:title" content="Amit Makwana | MERN Stack Developer">
+    <meta property="og:description" content="Full Stack Developer specializing in React.js, Node.js, Express.js, MongoDB, and PWA development.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="./me.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./me.png">
+
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link
       rel="stylesheet"
@@ -23,12 +38,17 @@
                 Amit <span>Makwana</span>
             </a>
 
-            <div class="nav-pages">
-                <a href="#Home">Home</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="nav-pages" id="navPages">
+                <a href="#Home" class="active">Home</a>
                 <a href="#About">About</a>
-                <a href="#Skill">Skills</a>
                 <a href="#Experience">Experience</a>
+                <a href="#Skill">Skills</a>
                 <a href="#Education">Education</a>
+                <a href="#Certificates">Certificates</a>
                 <a href="#Projects">Projects</a>
                 <a href="#Contact">Contact</a>
             </div>
@@ -49,12 +69,12 @@
 
                 <div class="Home-name">
                     <ul class="dynamic-txts">
-                    <li>Hi, I'm Amit Makwana</li>
+                        <li id="typingText">Hi, I'm Amit Makwana</li>
                     </ul>
                 </div>
 
                 <h2 class="start">
-                    Building Modern & Responsive
+                    Building Modern &amp; Responsive
                     Full-Stack Web Applications
                 </h2>
 
@@ -67,10 +87,11 @@
 
                 <p class="message2">
                     I have practical web development experience through
-                    internships and hands-on projects. My projects include
+                    internships, client work, and hands-on projects. My
+                    projects include Disha Diamonds Hub, a live MERN
+                    Progressive Web App for workshop management, and
                     PizzaHub, a full-stack pizza delivery and inventory
-                    management application with user authentication,
-                    order management, and an admin dashboard.
+                    management application.
                 </p>
 
                 <div class="tech-tags">
@@ -84,6 +105,7 @@
                     <span>Tailwind CSS</span>
                     <span>REST APIs</span>
                     <span>JWT</span>
+                    <span>PWA</span>
                     <span>Git</span>
                     <span>GitHub</span>
                     <span>HTML5</span>
@@ -99,6 +121,10 @@
                     <a href="#Projects" class="btn btn-outline">
                         Explore Projects <span>→</span>
                     </a>
+
+                    <a href="./Amit_Makwana_Resume.pdf" download class="btn btn-outline">
+                        Resume <i class="fa-solid fa-download"></i>
+                    </a>
                 </div>
 
                 <div class="social-links">
@@ -110,7 +136,7 @@
                        target="_blank" rel="noopener noreferrer"
                        aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
 
-                    <a href="https://www.instagram.com/makwana__amit__1204/"
+                    <a href="https://www.instagram.com/Official_makwana_1204/"
                        target="_blank" rel="noopener noreferrer"
                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                 </div>
@@ -149,33 +175,34 @@
 
                     <p>
                         Hi, I'm Amit Makwana, a BCA graduate from Sardar Patel
-                        University and an aspiring Full Stack Developer
-                        passionate about creating responsive and user-friendly
-                        web applications.
+                        University and a Full Stack Developer passionate about
+                        creating responsive and user-friendly web applications.
                     </p>
 
                     <p>
                         My primary technology stack is MERN — React.js,
                         Node.js, Express.js, and MongoDB. I also work with
-                        JavaScript, Tailwind CSS, REST APIs, JWT authentication,
-                        MySQL, and Git.
+                        JavaScript, Vite, Tailwind CSS, REST APIs, JWT
+                        authentication, Progressive Web Apps (PWA), MySQL,
+                        and Git.
                     </p>
 
                     <p>
                         I completed a 120-hour Full Stack Development
                         internship at Information Technology Centre (ITC)
                         and participated in the Oasis Infobyte internship
-                        program. I am also developing my skills through
-                        full-stack training and internship experience at
-                        GRRAS IT Solutions.
+                        program. I am currently developing my skills further
+                        at GRRAS IT Solutions.
                     </p>
 
                     <p>
-                        My key project, PizzaHub, is a full-stack pizza
-                        delivery and inventory management application
-                        featuring authentication, cart and wishlist
-                        management, COD/manual payment options, order
-                        tracking, and an admin dashboard.
+                        My key projects include <strong>Disha Diamonds Hub</strong>,
+                        a live MERN-stack Progressive Web App built for a
+                        diamond polishing workshop to track production
+                        departments, employee attendance, and accounting, as
+                        well as <strong>PizzaHub</strong>, a full-stack pizza
+                        delivery and inventory management application with an
+                        admin dashboard.
                     </p>
 
                     <p>
@@ -189,7 +216,7 @@
                 <div class="stats-grid">
 
                     <div class="stat-card">
-                        <h3>5</h3>
+                        <h3>5+</h3>
                         <p>Projects</p>
                     </div>
 
@@ -216,9 +243,9 @@
         <section class="section-container section-card" id="Experience">
 
             <div class="section-heading">
-                <h2>Experience & <span>Internships</span></h2>
+                <h2>Experience &amp; <span>Internships</span></h2>
                 <p>
-                    My journey through internships, practical projects,
+                    My journey through freelance client work, internships,
                     and continuous full-stack development learning.
                 </p>
             </div>
@@ -230,26 +257,55 @@
 
                     <div class="experience-card">
                         <div class="experience-top">
-                            <span class="badge">Internship · Completed</span>
-                            <span class="date">November 2025</span>
+                            <span class="badge badge-active">Freelance · Active</span>
+                            <span class="date">2026 – Present</span>
                         </div>
 
-                        <h3>Full Stack Development &amp; Mobile App Development Intern</h3>
+                        <h3>Freelance MERN Stack Developer</h3>
 
-                        <h4>Information Technology Centre (ITC)</h4>
+                        <h4>Independent Client Projects</h4>
 
                         <p>
-                            Completed a 120-hour internship covering full-stack
-                            development, frontend and backend workflows.
-                            Worked with React.js, Node.js, and MongoDB and
-                            earned Grade B (Very Good) for overall performance.
+                            Designing and deploying full-stack Progressive Web
+                            Apps for diamond polishing workshops, including
+                            production tracking, attendance, and admin panels
+                            using React, Node.js, Express, MongoDB, Vercel, and Render.
                         </p>
 
                         <div class="tech-tags">
                             <span>React.js</span>
                             <span>Node.js</span>
                             <span>MongoDB</span>
-                            <span>Web Development</span>
+                            <span>PWA</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="timeline-item">
+                    <div class="timeline-marker"></div>
+
+                    <div class="experience-card">
+                        <div class="experience-top">
+                            <span class="badge badge-active">Internship · Currently Active</span>
+                            <span class="date">October 2026 – Present</span>
+                        </div>
+
+                        <h3>Full Stack Development Intern</h3>
+
+                        <h4>GRRAS IT Solutions, Ahmedabad</h4>
+
+                        <p>
+                            Selected for a six-month Full Stack Development
+                            internship focused on technical learning,
+                            practical skill development, and guided
+                            hands-on experience.
+                        </p>
+
+                        <div class="tech-tags">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
                         </div>
                     </div>
                 </article>
@@ -288,26 +344,26 @@
 
                     <div class="experience-card">
                         <div class="experience-top">
-                            <span class="badge badge-active">Internship · Currently Active</span>
-                            <span class="date">October 2026 – Present</span>
+                            <span class="badge">Internship · Completed</span>
+                            <span class="date">November 2025</span>
                         </div>
 
-                        <h3>Full Stack Development Intern</h3>
+                        <h3>Full Stack Development &amp; Mobile App Development Intern</h3>
 
-                        <h4>GRRAS IT Solutions, Ahmedabad</h4>
+                        <h4>Information Technology Centre (ITC)</h4>
 
                         <p>
-                            Selected for a six-month Full Stack Development
-                            internship focused on technical learning,
-                            practical skill development, and guided
-                            hands-on experience.
+                            Completed a 120-hour internship covering full-stack
+                            development, frontend and backend workflows.
+                            Worked with React.js, Node.js, and MongoDB and
+                            earned Grade B (Very Good) for overall performance.
                         </p>
 
                         <div class="tech-tags">
                             <span>React.js</span>
                             <span>Node.js</span>
-                            <span>Express.js</span>
                             <span>MongoDB</span>
+                            <span>Web Development</span>
                         </div>
                     </div>
                 </article>
@@ -335,6 +391,7 @@
                         <span>CSS3</span>
                         <span>Vite</span>
                         <span>Tailwind CSS</span>
+                        <span>PWA</span>
                     </div>
                 </div>
 
@@ -361,12 +418,14 @@
 
                 <div class="skill-card">
                     <div class="skill-icon">⌘</div>
-                    <h3>Tools</h3>
+                    <h3>Tools &amp; Deployment</h3>
                     <div class="skill-list">
                         <span>Git</span>
                         <span>GitHub</span>
                         <span>Postman</span>
                         <span>VS Code</span>
+                        <span>Vercel</span>
+                        <span>Render</span>
                     </div>
                 </div>
 
@@ -431,6 +490,34 @@
             </div>
         </section>
 
+        <section class="section-container section-card" id="Certificates">
+
+            <div class="section-heading">
+                <h2>Certifications &amp; <span>Achievements</span></h2>
+                <p>Verified internships and completed technical training.</p>
+            </div>
+
+            <div class="education-grid">
+
+                <article class="education-card">
+                    <div class="education-icon">📜</div>
+                    <span class="date">November 2025</span>
+                    <h3>Full Stack &amp; Mobile App Development</h3>
+                    <h4>Information Technology Centre (ITC)</h4>
+                    <p>Completed 120 hours of intensive training and earned Grade B (Very Good).</p>
+                </article>
+
+                <article class="education-card">
+                    <div class="education-icon">🏅</div>
+                    <span class="date">September – October 2026</span>
+                    <h3>Web Development &amp; Designing Internship</h3>
+                    <h4>Oasis Infobyte (OIBSIP)</h4>
+                    <p>Completed practical web development tasks and submitted deliverables via GitHub.</p>
+                </article>
+
+            </div>
+        </section>
+
         <section class="section-container section-card" id="Projects">
 
             <div class="section-heading">
@@ -444,6 +531,53 @@
                 <article class="project-card">
                     <div class="project-image">
                         <img
+                            src="./disha.png"
+                            alt="Disha Diamonds Hub web application screenshot"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <div class="project-content">
+                        <span class="project-number">PROJECT 01</span>
+
+                        <h3>💎 Disha Diamonds Hub – Workshop Management PWA</h3>
+
+                        <p>
+                            Full-stack MERN Progressive Web App built for a
+                            diamond polishing workshop to track production
+                            across Mathala, Talia, Table, Pel, and Mathala
+                            pedha departments, along with employee attendance,
+                            accounting, and admin/employee panels.
+                        </p>
+
+                        <div class="skill-list">
+                            <span>React.js</span>
+                            <span>Vite</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                            <span>PWA</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://disha-diamonds-hub.vercel.app/"
+                               target="_blank" rel="noopener noreferrer">
+                                Live Demo ↗
+                            </a>
+
+                            <a href="https://github.com/AmitMakwana1204/Disha_Diamonds_Hub"
+                               target="_blank" rel="noopener noreferrer">
+                                GitHub ↗
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img
                             src="./pizza.png"
                             alt="PizzaHub pizza delivery application screenshot"
                             loading="lazy"
@@ -451,7 +585,7 @@
                     </div>
 
                     <div class="project-content">
-                        <span class="project-number">PROJECT 01</span>
+                        <span class="project-number">PROJECT 02</span>
 
                         <h3>🍕 PizzaHub – Pizza Delivery Application</h3>
 
@@ -487,50 +621,6 @@
                     </div>
                 </article>
 
-
-                <!-- Project 2 -->
-                <article class="project-card">
-                    <div class="project-image">
-                        <img
-                            src="./task.png"
-                            alt="Employee Task Management System screenshot"
-                            loading="lazy"
-                        >
-                    </div>
-
-                    <div class="project-content">
-                        <span class="project-number">PROJECT 02</span>
-
-                        <h3>Employee Task Management System</h3>
-
-                        <p>
-                            Full-stack employee task management application
-                            with authentication, role-based dashboards,
-                            task assignment, and task tracking features.
-                        </p>
-
-                        <div class="skill-list">
-                            <span>React</span>
-                            <span>Node.js</span>
-                            <span>Express</span>
-                            <span>MongoDB</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://employee-task-management-vert.vercel.app"
-                               target="_blank" rel="noopener noreferrer">
-                                Live Demo ↗
-                            </a>
-
-                            <a href="https://github.com/AmitMakwana1204/employee-task-management"
-                               target="_blank" rel="noopener noreferrer">
-                                GitHub ↗
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-
                 <!-- Project 3 -->
                 <article class="project-card">
                     <div class="project-image">
@@ -565,90 +655,6 @@
                             </a>
 
                             <a href="https://github.com/AmitMakwana1204/New_portfolio"
-                               target="_blank" rel="noopener noreferrer">
-                                GitHub ↗
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- Project 4 -->
-                <article class="project-card">
-                    <div class="project-image">
-                        <img
-                            src="./fashion.png"
-                            alt="E-commerce platform screenshot"
-                            loading="lazy"
-                        >
-                    </div>
-
-                    <div class="project-content">
-                        <span class="project-number">PROJECT 04</span>
-
-                        <h3>E-commerce Platform</h3>
-
-                        <p>
-                            E-commerce application with product listings,
-                            shopping cart functionality, and backend
-                            integration for an online shopping experience.
-                        </p>
-
-                        <div class="skill-list">
-                            <span>React</span>
-                            <span>Django</span>
-                            <span>MySQL</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://men-fashion-hub-h5p9.vercel.app/"
-                               target="_blank" rel="noopener noreferrer">
-                                Live Demo ↗
-                            </a>
-
-                            <a href="https://github.com/AmitMakwana1204/e-commerce-platform"
-                               target="_blank" rel="noopener noreferrer">
-                                GitHub ↗
-                            </a>
-                        </div>
-                    </div>
-                </article>
-
-
-                <!-- Project 5 -->
-                <article class="project-card">
-                    <div class="project-image">
-                        <img
-                            src="./code.png"
-                            alt="Online code editor screenshot"
-                            loading="lazy"
-                        >
-                    </div>
-
-                    <div class="project-content">
-                        <span class="project-number">PROJECT 05</span>
-
-                        <h3>Online Code Editor</h3>
-
-                        <p>
-                            Browser-based code editor supporting HTML,
-                            CSS, and JavaScript with a live preview
-                            for testing frontend code.
-                        </p>
-
-                        <div class="skill-list">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://amitmakwana1204.github.io/online-code-editor/"
-                               target="_blank" rel="noopener noreferrer">
-                                Live Demo ↗
-                            </a>
-
-                            <a href="https://github.com/AmitMakwana1204/online-code-editor"
                                target="_blank" rel="noopener noreferrer">
                                 GitHub ↗
                             </a>
@@ -712,13 +718,15 @@
 
                 <div class="contact-form-wrapper">
 
-                    <form class="contact-form">
+                    <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+
+                        <input type="hidden" name="access_key" value="d02bcf15-253b-48d4-b222-9afb71bef472">
 
                         <label for="name">Your Name</label>
                         <input
                             type="text"
                             id="name"
-                            name="Name"
+                            name="name"
                             placeholder="Enter your name"
                             required
                         >
@@ -727,7 +735,7 @@
                         <input
                             type="email"
                             id="email"
-                            name="Email"
+                            name="email"
                             placeholder="Enter your email"
                             required
                         >
@@ -736,7 +744,7 @@
                         <input
                             type="text"
                             id="subject"
-                            name="Subject"
+                            name="subject"
                             placeholder="Enter subject"
                             required
                         >
@@ -744,14 +752,17 @@
                         <label for="message">Message</label>
                         <textarea
                             id="message"
-                            name="Message"
-                            rows="10"
+                            name="message"
+                            rows="5"
                             placeholder="Write your message..."
+                            required
                         ></textarea>
 
-                        <button type="submit" class="btn btn-primary">
+                        <button type="submit" class="btn btn-primary" id="submitBtn">
                             Send Message ↗
                         </button>
+
+                        <p id="formStatus" style="margin-top: 10px; font-size: 0.95rem;"></p>
 
                     </form>
                 </div>
@@ -761,6 +772,11 @@
 
     </main>
 
+    <footer class="footer">
+        <p>© 2026 Amit Makwana. Built with HTML, CSS &amp; JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
