@@ -6,25 +6,30 @@ import "./Navbar.css";
 function Navbar() {
   return (
     <nav className="jio-navbar">
-      <Link to="/" className="navbar-brand">
+
+        <Link to="/" className="navbar-brand">
         <img src={logo} className="logo" alt="JioTV" />
         <span>JioTV</span>
-      </Link>
+        </Link>
 
-      <Link to="/" className="center-link">
-        Home
-      </Link>
+        <Link to="/" className="center-link">
+          Home
+        </Link>
 
-      <div className="right-menu">
+        <div className="right-menu">
+
         <Link to="/login" className="auth-link">
           Login
         </Link>
+
         <Link to="/register" className="auth-link">
           Register
         </Link>
+
         <Link to="/login" className="profile-icon">
           <i className="fa-solid fa-user"></i>
         </Link>
+
       </div>
     </nav>
   );

@@ -5,6 +5,9 @@ function Login() {
   function handleLogin(e) {
     e.preventDefault();
 
+    let Email1 = "makwanaamit985@gmail.com";
+    let Password1 = "123456";
+
     let email = document.getElementById("email").value.trim();
     let pass = document.getElementById("password").value;
 
@@ -25,15 +28,24 @@ function Login() {
       document.getElementById("passwordError").innerHTML = "";
     }
 
-    if (isValid === true) {
+    if (isValid === true && email === Email1 && pass === Password1) {
       console.log("Email :", email);
       console.log("Password :", pass);
 
       const successMsg = document.getElementById("successMessage");
+      successMsg.style.display = "block";
       successMsg.innerHTML = "Login successful! Welcome back, " + email;
       successMsg.style.display = "block";
 
       document.getElementById("loginForm").reset();
+    }
+    else {
+        const successMsg = document.getElementById("successMessage");
+        successMsg.style.display = "none";
+
+        const errorMsg = document.getElementById("errorMessage");
+        errorMsg.style.display = "block";
+        errorMsg.innerHTML = "Invalid email or password.";
     }
   }
 
@@ -66,6 +78,7 @@ function Login() {
           <button type="submit">Login</button>
 
           <div className="success-message" id="successMessage"></div>
+          <div className="error-message" id="errorMessage"></div>
         </form>
       </div>
     </div>
